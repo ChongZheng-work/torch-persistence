@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "torch-persistence"
+version = "0.1.0"
+description = "Differentiable persistent homology and learnable persistence-diagram layers for PyTorch"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Chong Zheng" }]
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "numpy", "gudhi>=3.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+experiments = ["matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
