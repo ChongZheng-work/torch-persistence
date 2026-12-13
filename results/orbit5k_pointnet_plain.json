@@ -1,0 +1,41 @@
+{
+ "meta": {
+  "epochs": 60,
+  "epochs_pointnet": 25,
+  "splits": 3,
+  "max_points": 400,
+  "n_orbits": 5000,
+  "torch": "2.15.0+cpu",
+  "python": "3.13.18",
+  "machine": "x86_64"
+ },
+ "results": {
+  "pointnet-plain": {
+   "runs": [
+    {
+     "split": 0,
+     "test_accuracy": 0.9853333333333333,
+     "train_seconds": 901.8549785614014,
+     "parameters": 76229,
+     "epochs": 25
+    },
+    {
+     "split": 1,
+     "test_accuracy": 0.9886666666666667,
+     "train_seconds": 901.4840025901794,
+     "parameters": 76229,
+     "epochs": 25
+    },
+    {
+     "split": 2,
+     "test_accuracy": 0.9833333333333333,
+     "train_seconds": 1083.018168926239,
+     "parameters": 76229,
+     "epochs": 25
+    }
+   ],
+   "mean": 0.9857777777777778,
+   "std": 0.002694301256218296
+  }
+ }
+}

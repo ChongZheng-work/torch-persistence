@@ -1,0 +1,26 @@
+{
+ "points": {
+  "initial_top_h1": 0.13320431113243103,
+  "final_top_h1": 1.8313549757003784,
+  "initial_other_h1": 0.3037221431732178,
+  "final_other_h1": 0.001289665699005127
+ },
+ "images": {
+  "clean": {
+   "b0": 1,
+   "b1": 1
+  },
+  "noisy": {
+   "b0": 77,
+   "b1": 22
+  },
+  "box_blur": {
+   "b0": 1,
+   "b1": 0
+  },
+  "blur_plus_topological_prior": {
+   "b0": 1,
+   "b1": 1
+  }
+ }
+}
